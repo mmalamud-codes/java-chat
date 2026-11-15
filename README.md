@@ -7,6 +7,7 @@ If you are looking to run this, make sure to install the latest version of Java 
 Here are the commands by the way:
 
 javac filename.java (this is to compile the file)
+
 java  filename (this is to run the file)
 
 Note: Don't forget to cd to the directory at which you saved these files, make sure they're in the same folder/directory before compiling or else JDK will give you an error.
