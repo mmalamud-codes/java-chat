@@ -1,13 +1,15 @@
-This is a Java chat application that I created to gain a deeper understanding about networking and how chat applications work. 
-In this repository, you'll notice that I've used server sockets and sockets to program this, along with OOP programming. Feel free to
-make as many changes as you like since there will be a website version coming out soon.
+#Java-Chat
+A chat application based inside the terminal. The purpose of this project was to allow me to learn/understand how one user communicates with another digitally.
 
-If you are looking to run this, make sure to install the latest version of Java if you haven't done that already. The version that I have currently installed is 25.0.4.1. Also, make sure to open three terminal windows, two for the clients and one for the server, to further run this.
+##How do I run this?
+1. Make sure you have Java installed. Since this repository is only source code, you're going to need to download, compile, and run it.
 
-Here are the commands by the way:
+2. Click on code when you open this repository. Then, select "Download ZIP" to obtain all of the available source code.
 
-javac filename.java (this is to compile the file)
+3. Make sure you put all of the files needed in a specific directory you are most comfortable with. Then, open the terminal and type the following "cd ~/Desktop/Files/Java". The way you write it depends on where you put the files/whether you're on MacOS or Windows.
 
-java  filename (this is to run the file)
+4. Open three terminal windows for the server and two clients. Go to the directory at which you saved the files given, and type the following "javac filename.java". Note that you will need to replace "filename.java" with each file in this repository to compile them.
 
-Note: Don't forget to cd to the directory at which you saved these files, make sure they're in the same folder/directory before compiling or else JDK will give you an error.
+5. Lastly, in two of these terminal windows type "java JavaClient". Then, in the last window type "java JavaServer" to run the example application.
+
+Feel free to modify, look over, or study any of my source code.
