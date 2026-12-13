@@ -1,7 +1,8 @@
-#Java-Chat
+# Java-Chat
 A chat application based inside the terminal. The purpose of this project was to allow me to learn/understand how one user communicates with another digitally.
 
-##How do I run this?
+
+# How do I run this?
 1. Make sure you have Java installed. Since this repository is only source code, you're going to need to download, compile, and run it.
 
 2. Click on code when you open this repository. Then, select "Download ZIP" to obtain all of the available source code.
